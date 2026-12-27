@@ -17,3 +17,8 @@ Quando alterar arquivos do app, incremente o identificador CACHE em sw.js (ex.: 
 
 ## Meta de R$ 10 mil
 São 140 depósitos, com valores de R$ 1 a R$ 141, exceto R$ 11. A soma é exatamente R$ 10.000. A ordem é livre. As demais metas usam o mesmo cálculo, com valores inteiros entre R$ 100 e R$ 100.000.
+
+## Versão 2 — Meu perfil
+Toque no avatar da tela inicial ou em Ajustes > Meu perfil. Escolha nome, apresentação do personagem (masculino, feminino ou neutro), estilo, cabelo, pele, roupas, acessórios, barba e expressão. A apresentação aplica uma combinação inicial; todas as opções continuam livres. Escolha uma das oito paletas ou uma cor personalizada e combine com o modo claro/escuro. A cor selecionada é usada como base para os tons da interface e ajustada para legibilidade. Salve para aplicar ao app inteiro. O gerador de avatares SVG é local, original e não necessita de conexão nem de serviços externos. Referências consultadas: https://github.com/dicebear/dicebear e https://github.com/HB0N0/AvataaarsJs (não incorporadas).
+
+Os registros e backups da versão 1 continuam compatíveis. Se você já publicou a versão 1, substitua todos os arquivos na mesma raiz e mantenha o mesmo endereço. Faça um backup antes da atualização. A aparência e o avatar também passam a fazer parte dos backups.
